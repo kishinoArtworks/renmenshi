@@ -56,3 +56,5 @@ Disallow: /
 # --- 通常の検索エンジンは許可 ---
 User-agent: *
 Allow: /
+
+Sitemap: https://renmenshi.kishino-artworks.com/sitemap.xml
