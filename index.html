@@ -6,6 +6,9 @@
   <!-- Google Analytics 4 (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RD4MCSPCQ5"></script>
   <script>
+    // 自分の端末は数えない：?ga_off=1 を一度開くとこのブラウザは除外、?ga_on=1 で解除。本番ドメイン以外でも送らない
+    try{var q=location.search,k='kishino_ga_off';if(/[?&]ga_off=1/.test(q))localStorage.setItem(k,'1');if(/[?&]ga_on=1/.test(q))localStorage.removeItem(k);if(localStorage.getItem(k)==='1')window['ga-disable-G-RD4MCSPCQ5']=true;}catch(e){}
+    if(location.hostname!=='renmenshi.kishino-artworks.com')window['ga-disable-G-RD4MCSPCQ5']=true;
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
